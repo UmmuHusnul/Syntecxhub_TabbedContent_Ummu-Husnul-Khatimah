@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Content Section</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tabs-container">
+        <nav class="tabs-header">
+            <button class="tab-btn active" data-target="#overview">Overview</button>
+            <button class="tab-btn" data-target="#info">Details</button>
+            <button class="tab-btn" data-target="#contact">Contact</button>
+        </nav>
+
+        <div class="tabs-content">
+            <div class="content-panel active" id="overview">
+                <h3>Welcome!</h3>
+                <p>This is a minimal project overview. We focus on clean aesthetics and smooth user interactions to provide a stress-free experience.</p>
+            </div>
+
+            <div class="content-panel" id="info">
+                <h3>Technical Details</h3>
+                <p>The interface uses Poppins for typography and a soft color palette. It’s fully responsive and lightweight.</p>
+            </div>
+
+            <div class="content-panel" id="contact">
+                <h3>Get In Touch</h3>
+                <p>Feel free to reach out via email at <u>ummuhusnul124@gmail.com</u>. Our team usually responds within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
